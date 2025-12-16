@@ -1,37 +1,37 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Title>BlazorGE.Graphics2D.net</Title>
+    <Description>BlazorGE (Game Engine) is a lightweight Blazor game engine/framework created by Aventius and other contributors (see Git repo)</Description>
+    <PackageProjectUrl>https://github.com/mccabe93/BlazorGE/tree/net10</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/mccabe93/BlazorGE/tree/net10</RepositoryUrl>
+    <PackageTags>Blazor,aspnetcore,game-development,game-engine,game-framework,game,development,engine,framework,canvas</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <Version>10.0.0.0</Version>
+    <Company>Aventius,others</Company>
+    <Authors>Aventius,others</Authors>
 
-	<PropertyGroup>
-		<TargetFramework>net8.0</TargetFramework>
-		<Nullable>disable</Nullable>
-		<ImplicitUsings>enable</ImplicitUsings>
-		<Title>BlazorGE.Graphics2D</Title>
-		<Description>BlazorGE (Game Engine) is a lightweight Blazor game engine/framework created by Aventius and other contributors (see Git repo)</Description>
-		<PackageProjectUrl>https://github.com/aventius-software/BlazorGE</PackageProjectUrl>
-		<RepositoryUrl>https://github.com/aventius-software/BlazorGE</RepositoryUrl>
-		<PackageTags>Blazor,aspnetcore,game-development,game-engine,game-framework,game,development,engine,framework,canvas</PackageTags>
-		<PackageLicenseExpression>MIT</PackageLicenseExpression>
-		<Version>1.1.0</Version>
-		<Company>Aventius,others</Company>
-		<Authors>Aventius,others</Authors>
-
-		<!-- 
+    <!-- 
 		This is required for 'unmarshalled' JS stuff see the documentation listed in the url below:-
 		https://learn.microsoft.com/en-us/aspnet/core/blazor/javascript-interoperability/import-export-interop?view=aspnetcore-8.0
 		-->
-		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-	</PropertyGroup>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <PackageId>BlazorGE.Graphics2D.net</PackageId>
+  </PropertyGroup>
 
-	<ItemGroup>
-		<SupportedPlatform Include="browser" />
-	</ItemGroup>
+  <ItemGroup>
+    <SupportedPlatform Include="browser" />
+  </ItemGroup>
 
-	<ItemGroup>
-		<PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="8.0.5" />
-	</ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.1" />
+  </ItemGroup>
 
-	<ItemGroup>
-		<ProjectReference Include="..\BlazorGE.Graphics\BlazorGE.Graphics.csproj" />
-		<ProjectReference Include="..\BlazorGE.Input\BlazorGE.Input.csproj" />
-	</ItemGroup>
-
+  <ItemGroup>
+    <ProjectReference Include="..\BlazorGE.Graphics\BlazorGE.Graphics.csproj" />
+    <ProjectReference Include="..\BlazorGE.Input\BlazorGE.Input.csproj" />
+  </ItemGroup>
 </Project>
